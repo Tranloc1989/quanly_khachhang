@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-11-29T07:23:22.2066281+07:00",
+  "generatedAt": "2026-12-09T08:44:02.0387346+07:00",
   "stats": {
-    "total": 24,
-    "tanKy": 19,
-    "doLuong": 2,
-    "tongHop": 3,
-    "deleted": 7,
+    "total": 20,
+    "tanKy": 18,
+    "doLuong": 0,
+    "tongHop": 2,
+    "deleted": 13,
     "statuses": {
       "hoanThanh": 0,
-      "lenPhuongAn": 11,
+      "lenPhuongAn": 10,
       "dangXay": 4,
-      "sanXuat": 7,
-      "huyDon": 2
+      "sanXuat": 6,
+      "huyDon": 0
     }
   },
   "customers": [
@@ -22,35 +22,24 @@
       "phone": "",
       "address": "Cây xăng đường mòn",
       "area": "TanKy",
-      "status": "SanXuat",
-      "note": "Bếp, Tủ sách",
-      "updatedAt": "2026-11-17T07:09:42.8115982+07:00"
-    },
-    {
-      "id": "252553a6-5a12-4ed6-aa81-d29b24cd9755",
-      "code": "2",
-      "name": "Chị liên",
-      "phone": "",
-      "address": "Tân mỹ",
-      "area": "TanKy",
-      "status": "SanXuat",
-      "note": "Bếp, P khách, P Ngủ, P thờ",
-      "updatedAt": "2026-11-17T07:09:39.8292259+07:00"
+      "status": "LenPhuongAn",
+      "note": "Tủ sách",
+      "updatedAt": "2026-12-09T08:38:42.8106451+07:00"
     },
     {
       "id": "b60bd2f8-a16e-4950-8635-1069dd862038",
-      "code": "3",
+      "code": "2",
       "name": "Đậm chà",
       "phone": "",
       "address": "Chợ mới",
       "area": "TanKy",
-      "status": "SanXuat",
-      "note": "Quầy bar, chắp vá",
-      "updatedAt": "2026-11-17T07:09:33.7570994+07:00"
+      "status": "LenPhuongAn",
+      "note": "Ghế - Đố ngang tường",
+      "updatedAt": "2026-12-09T08:39:12.5665503+07:00"
     },
     {
       "id": "4da124f0-8501-402e-ad27-364bf00b94fd",
-      "code": "4",
+      "code": "3",
       "name": "Chị Minh nhàn",
       "phone": "034 8250138",
       "address": "Xóm bùng bục",
@@ -61,40 +50,29 @@
     },
     {
       "id": "dc02de68-2996-4ed6-acad-3435ce33e1de",
-      "code": "5",
+      "code": "4",
       "name": "Anh hào",
       "phone": "",
       "address": "Kỳ tân - Gần nhà thái vân",
       "area": "TanKy",
-      "status": "LenPhuongAn",
-      "note": "Vách tivi - 2 phòng ngủ",
-      "updatedAt": "2026-11-29T07:20:53.5573621+07:00"
+      "status": "SanXuat",
+      "note": "Vách tivi",
+      "updatedAt": "2026-12-09T08:39:42.1305406+07:00"
     },
     {
       "id": "9fa9d4af-bb8f-405b-9b7f-3303254fdcaa",
-      "code": "6",
+      "code": "5",
       "name": "Chị hợp",
       "phone": "083 9113810",
       "address": "Gần chú thào",
       "area": "TanKy",
-      "status": "LenPhuongAn",
+      "status": "SanXuat",
       "note": "",
-      "updatedAt": "2026-10-31T09:56:55.502667+07:00"
-    },
-    {
-      "id": "b07ea698-60bb-4227-ac00-796509fcbed9",
-      "code": "7",
-      "name": "Gì tuyết",
-      "phone": "",
-      "address": "Gần cây xăng đường mòn - Hoa tuyến cũ",
-      "area": "TanKy",
-      "status": "HuyDon",
-      "note": "tủ bếp",
-      "updatedAt": "2026-11-29T07:22:47.2046496+07:00"
+      "updatedAt": "2026-12-09T08:39:46.2980975+07:00"
     },
     {
       "id": "d47a7179-a060-4a87-a79d-a169053dc061",
-      "code": "8",
+      "code": "6",
       "name": "Nhà lộc tiến",
       "phone": "",
       "address": "Tân an",
@@ -105,40 +83,40 @@
     },
     {
       "id": "7855ecca-c9f3-4339-bad6-06e65abe6f40",
-      "code": "9",
+      "code": "7",
       "name": "Chị tâm",
       "phone": "",
       "address": "Tân an",
       "area": "TanKy",
       "status": "DangXay",
-      "note": "Full chưa đo",
-      "updatedAt": "2026-11-17T07:10:39.7016964+07:00"
+      "note": "Full",
+      "updatedAt": "2026-12-09T08:40:17.1353612+07:00"
     },
     {
       "id": "6a3812bc-5e31-44b3-a8e1-66bbc86c5ed9",
-      "code": "10",
+      "code": "8",
       "name": "Đại oanh",
       "phone": "",
       "address": "Quỳ hậu",
       "area": "TanKy",
-      "status": "HuyDon",
+      "status": "SanXuat",
       "note": "Phòng ngủ x2",
-      "updatedAt": "2026-11-29T07:23:08.6450028+07:00"
+      "updatedAt": "2026-12-09T08:40:23.0811954+07:00"
     },
     {
       "id": "a489bfb3-1875-4951-a4e1-6c382fe5f246",
-      "code": "11",
+      "code": "9",
       "name": "Anh cường",
       "phone": "",
       "address": "Quỳ hậu",
       "area": "TanKy",
       "status": "LenPhuongAn",
-      "note": "Phòng ngủ x2",
-      "updatedAt": "2026-10-31T09:51:16.2287874+07:00"
+      "note": "Phòng ngủ x2 SANG NĂM",
+      "updatedAt": "2026-12-09T08:40:43.8546581+07:00"
     },
     {
       "id": "230e9d10-0fe2-4fab-91fc-0b5e6fd5db7b",
-      "code": "12",
+      "code": "10",
       "name": "Em gái tuyết hùng",
       "phone": "",
       "address": "Khối 6",
@@ -149,7 +127,7 @@
     },
     {
       "id": "e1dd1249-aedc-464a-b42d-ed2fb04f1c48",
-      "code": "13",
+      "code": "11",
       "name": "Studio linh - HILI",
       "phone": "",
       "address": "Đường mòn",
@@ -160,7 +138,7 @@
     },
     {
       "id": "55719bb3-01bf-4a0b-8342-69ba9fac96f0",
-      "code": "14",
+      "code": "12",
       "name": "Gì hiệp",
       "phone": "084 8247506",
       "address": "Đối diện quân hiếu",
@@ -171,29 +149,18 @@
     },
     {
       "id": "c4b0aeb5-5fef-4663-a2a0-3dd65a42b378",
-      "code": "15",
+      "code": "13",
       "name": "Anh dũng thông",
       "phone": "",
       "address": "K7",
       "area": "TanKy",
-      "status": "LenPhuongAn",
-      "note": "Bếp",
-      "updatedAt": "2026-11-17T07:11:51.1556939+07:00"
-    },
-    {
-      "id": "bf746c2f-246a-4513-aabe-db34225f1529",
-      "code": "16",
-      "name": "Anh chinh",
-      "phone": "0975313738",
-      "address": "cột số 6 tân hương",
-      "area": "TanKy",
       "status": "SanXuat",
-      "note": "tủ bếp, tủ quần áo ( HẸN KHÁCH )",
-      "updatedAt": "2026-11-17T07:11:56.6437216+07:00"
+      "note": "Bếp",
+      "updatedAt": "2026-12-09T08:40:58.2976139+07:00"
     },
     {
       "id": "bba1ffb7-45b5-4704-b5a2-bfa9628ea1dc",
-      "code": "17",
+      "code": "14",
       "name": "Chị Huyền",
       "phone": "0985828848",
       "address": "Xóm cừa",
@@ -204,7 +171,7 @@
     },
     {
       "id": "7096572f-e3b2-4ac3-adcb-821fe1767527",
-      "code": "18",
+      "code": "15",
       "name": "Anh định",
       "phone": "",
       "address": "Nghĩa phúc",
@@ -215,7 +182,7 @@
     },
     {
       "id": "645729fb-0c5d-49ec-8114-c0ce30cc3895",
-      "code": "19",
+      "code": "16",
       "name": "Anh minh hường",
       "phone": "",
       "address": "Nghĩa phúc",
@@ -225,26 +192,26 @@
       "updatedAt": "2026-11-17T07:19:29.0824187+07:00"
     },
     {
-      "id": "86925065-833c-40d8-9fd0-f4a3d412ff1b",
-      "code": "1",
-      "name": "Anh huy Đá",
+      "id": "f4bcfef1-dddd-4c7e-a130-f6bebc0956cb",
+      "code": "17",
+      "name": "A Quỳnh hằng",
       "phone": "",
-      "address": "Giang sơn",
-      "area": "DoLuong",
-      "status": "LenPhuongAn",
-      "note": "Thêm phòng ngủ bố mẹ",
-      "updatedAt": "2026-11-17T07:12:30.1729462+07:00"
-    },
-    {
-      "id": "b8475947-78a7-444f-9394-eb37d39b395b",
-      "code": "2",
-      "name": "Chị hiền",
-      "phone": "",
-      "address": "Đô lương",
-      "area": "DoLuong",
+      "address": "K6",
+      "area": "TanKy",
       "status": "LenPhuongAn",
       "note": "Full",
-      "updatedAt": "2026-10-31T09:30:22.4037433+07:00"
+      "updatedAt": "2026-12-09T08:41:37.2734968+07:00"
+    },
+    {
+      "id": "70a5deca-aef3-4411-a50f-569bed2a5994",
+      "code": "18",
+      "name": "Nhà nghĩa hành",
+      "phone": "",
+      "address": "Nghĩa hành",
+      "area": "TanKy",
+      "status": "LenPhuongAn",
+      "note": "Bếp, 2 tủ đồ",
+      "updatedAt": "2026-12-09T08:42:24.6308233+07:00"
     },
     {
       "id": "4eb53757-481a-488d-aebe-6d8a19331fa6",
@@ -267,17 +234,6 @@
       "status": "DangXay",
       "note": "",
       "updatedAt": "2026-07-18T13:55:02.8545745+07:00"
-    },
-    {
-      "id": "028ad5d5-7616-45ae-bc5b-86914b21c9a6",
-      "code": "3",
-      "name": "Anh tiến",
-      "phone": "",
-      "address": "Nghĩa lộc, nghĩa đàn",
-      "area": "TongHop",
-      "status": "SanXuat",
-      "note": "Bếp + các phòng ngủ",
-      "updatedAt": "2026-10-31T09:45:14.3368803+07:00"
     }
   ]
 }
