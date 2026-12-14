@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-09T08:44:02.0387346+07:00",
+  "generatedAt": "2026-12-14T14:08:46.9110763+07:00",
   "stats": {
-    "total": 20,
-    "tanKy": 18,
+    "total": 23,
+    "tanKy": 20,
     "doLuong": 0,
-    "tongHop": 2,
-    "deleted": 13,
+    "tongHop": 3,
+    "deleted": 14,
     "statuses": {
       "hoanThanh": 0,
-      "lenPhuongAn": 10,
+      "lenPhuongAn": 12,
       "dangXay": 4,
-      "sanXuat": 6,
+      "sanXuat": 7,
       "huyDon": 0
     }
   },
@@ -22,9 +22,9 @@
       "phone": "",
       "address": "Cây xăng đường mòn",
       "area": "TanKy",
-      "status": "LenPhuongAn",
+      "status": "SanXuat",
       "note": "Tủ sách",
-      "updatedAt": "2026-12-09T08:38:42.8106451+07:00"
+      "updatedAt": "2026-12-14T14:03:57.8299815+07:00"
     },
     {
       "id": "b60bd2f8-a16e-4950-8635-1069dd862038",
@@ -33,9 +33,9 @@
       "phone": "",
       "address": "Chợ mới",
       "area": "TanKy",
-      "status": "LenPhuongAn",
+      "status": "SanXuat",
       "note": "Ghế - Đố ngang tường",
-      "updatedAt": "2026-12-09T08:39:12.5665503+07:00"
+      "updatedAt": "2026-12-14T14:04:03.8928676+07:00"
     },
     {
       "id": "4da124f0-8501-402e-ad27-364bf00b94fd",
@@ -148,19 +148,8 @@
       "updatedAt": "2026-11-17T07:11:20.912059+07:00"
     },
     {
-      "id": "c4b0aeb5-5fef-4663-a2a0-3dd65a42b378",
-      "code": "13",
-      "name": "Anh dũng thông",
-      "phone": "",
-      "address": "K7",
-      "area": "TanKy",
-      "status": "SanXuat",
-      "note": "Bếp",
-      "updatedAt": "2026-12-09T08:40:58.2976139+07:00"
-    },
-    {
       "id": "bba1ffb7-45b5-4704-b5a2-bfa9628ea1dc",
-      "code": "14",
+      "code": "13",
       "name": "Chị Huyền",
       "phone": "0985828848",
       "address": "Xóm cừa",
@@ -171,7 +160,7 @@
     },
     {
       "id": "7096572f-e3b2-4ac3-adcb-821fe1767527",
-      "code": "15",
+      "code": "14",
       "name": "Anh định",
       "phone": "",
       "address": "Nghĩa phúc",
@@ -182,7 +171,7 @@
     },
     {
       "id": "645729fb-0c5d-49ec-8114-c0ce30cc3895",
-      "code": "16",
+      "code": "15",
       "name": "Anh minh hường",
       "phone": "",
       "address": "Nghĩa phúc",
@@ -193,7 +182,7 @@
     },
     {
       "id": "f4bcfef1-dddd-4c7e-a130-f6bebc0956cb",
-      "code": "17",
+      "code": "16",
       "name": "A Quỳnh hằng",
       "phone": "",
       "address": "K6",
@@ -204,7 +193,7 @@
     },
     {
       "id": "70a5deca-aef3-4411-a50f-569bed2a5994",
-      "code": "18",
+      "code": "17",
       "name": "Nhà nghĩa hành",
       "phone": "",
       "address": "Nghĩa hành",
@@ -212,6 +201,39 @@
       "status": "LenPhuongAn",
       "note": "Bếp, 2 tủ đồ",
       "updatedAt": "2026-12-09T08:42:24.6308233+07:00"
+    },
+    {
+      "id": "ce3d35e5-59b4-4ede-acd8-0ab482f8c0c5",
+      "code": "18",
+      "name": "C Thanh",
+      "phone": "0977 099 330",
+      "address": "Làng rào",
+      "area": "TanKy",
+      "status": "LenPhuongAn",
+      "note": "Vách tivi - Sửa bếp từ",
+      "updatedAt": "2026-12-14T14:05:42.6002576+07:00"
+    },
+    {
+      "id": "617e8c19-a9b7-4f24-a3b3-5e4bd14393b1",
+      "code": "19",
+      "name": "Hà tú oanh",
+      "phone": "0705908686",
+      "address": "Làng rào",
+      "area": "TanKy",
+      "status": "LenPhuongAn",
+      "note": "2 Phòng ngủ",
+      "updatedAt": "2026-12-14T14:06:13.4179347+07:00"
+    },
+    {
+      "id": "dc21f8ae-2b6f-428f-b87a-488140b9127e",
+      "code": "20",
+      "name": "C Sa",
+      "phone": "",
+      "address": "Làng rào",
+      "area": "TanKy",
+      "status": "LenPhuongAn",
+      "note": "Bếp",
+      "updatedAt": "2026-12-14T14:06:51.6008624+07:00"
     },
     {
       "id": "4eb53757-481a-488d-aebe-6d8a19331fa6",
@@ -234,6 +256,17 @@
       "status": "DangXay",
       "note": "",
       "updatedAt": "2026-07-18T13:55:02.8545745+07:00"
+    },
+    {
+      "id": "fd80ac17-2349-4d8d-b425-8ff4e328dbaf",
+      "code": "3",
+      "name": "C Quỳnh",
+      "phone": "098 6769666",
+      "address": "Thái hoà",
+      "area": "TongHop",
+      "status": "LenPhuongAn",
+      "note": "Vách tivi - Quầy bar",
+      "updatedAt": "2026-12-14T14:08:44.9131233+07:00"
     }
   ]
 }
